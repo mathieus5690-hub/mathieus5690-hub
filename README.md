@@ -14,10 +14,10 @@ em busca de **estágio em TI**.
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
 
 ## 📚 Estudando
-Sistemas distribuídos, redes, cloud computing, modelagem de dados e análise de requisitos.
+Sistemas distribuídos, redes, cloud computing, modelagem de dados e análise de requisitos, python, c, javascript, java, html, css, interface e usabilidade, arquitetura e organização de computadores, modelagem de sistemas, modelagem de dados, logica computacional, logica de programação, engenharia de software, sistema operacional, Desenvolvimento web.
 
 ## 🎯 Objetivo
-Aplicar raciocínio lógico na solução de problemas, bugs e travamentos, e crescer na área de desenvolvimento.
+Aprendendo um pouco de cada matéria e aplicando no dia a dia.
 
 ## 📫 Contato
 - E-mail: mathieus5690@gmail.com
