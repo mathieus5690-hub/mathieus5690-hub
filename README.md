@@ -14,7 +14,7 @@ em busca de **estágio em TI**.
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
 
 ## 📚 Estudando
-Sistemas distribuídos, redes, cloud computing, modelagem de dados e análise de requisitos, python, c, javascript, java, html, css, interface e usabilidade, arquitetura e organização de computadores, modelagem de sistemas, modelagem de dados, logica computacional, logica de programação, engenharia de software, sistema operacional, Desenvolvimento web, banco de dados, mysql.
+Sistemas distribuídos, redes, cloud computing, modelagem de dados e análise de requisitos, python, c, javascript, java, html, css, interface e usabilidade, arquitetura e organização de computadores, modelagem de sistemas, modelagem de dados, logica computacional, logica de programação, engenharia de software, sistema operacional, Desenvolvimento web, banco de dados, mysql, Github, Git.
 
 ## 🎯 Objetivo
 Aprendendo um pouco de cada matéria e aplicando no dia a dia.
